@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Explora Ecuador</title>
+</head>
+<body>
+
+    <header>
+        <h1>Explora Ecuador</h1>
+        <nav>
+            <ul>
+                <li><a href="/Evaluacion.html">Inicio</a></li>
+                <li><a href="/pages/Destinos.html">Destinos</a></li>
+                <li><a href="/pages/Galeria.html">Galería</a></li>
+                <li><a href="/pages/Contactos.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Contáctanos</h2>
+        <p>¿Tienes dudas sobre tu próximo viaje? ¡Escríbenos!</p>
+
+        <form action="#" method="post">
+            <!-- 8 Inputs -->
+            <div>
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+
+            <div>
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div>
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="telefono">
+            </div>
+
+            <div>
+                <label for="fecha">Fecha estimada de viaje:</label>
+                <input type="date" id="fecha" name="fecha">
+            </div>
+
+            <div>
+                <label for="destino">Destino de interés:</label>
+                <input type="text" id="destino" name="destino" placeholder="Ej: Montañita, Cuenca">
+            </div>
+
+            <div>
+                <label for="personas">Número de personas:</label>
+                <input type="number" id="personas" name="personas" min="1" max="20">
+            </div>
+
+            <div>
+                <label for="newsletter">¿Deseas recibir ofertas?</label>
+                <input type="checkbox" id="newsletter" name="newsletter" checked>
+            </div>
+
+            <div>
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+            </div>
+
+            <button type="submit">Enviar Consulta</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Explora Ecuador - Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
